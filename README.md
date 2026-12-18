@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm OwenReed38977
 
-<!--
-**OwenReed38977/OwenReed38977** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minimal code, maximal vibes. DevOps engineer.
 
-Here are some ideas to get you started:
+> Hey all! I'm a computer engineering student who enjoys bouldering. Enjoys writing Kotlin. Learning German. Writing about what I build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Around Iasi; Learning Kotlin and Perl; Exploring developer tooling.
+
+**What do you do?**
+I'm a DevOps engineer. Writing software, learning in public. Based in Iasi.
+
+**What do you work with?**
+Kotlin, SQL & PostgreSQL, OCaml, Scala, Python, R, Swift & iOS.
+
+**What do you do outside of code?**
+Enjoys kayaking and indie games. Collecting hobbies faster than time.
